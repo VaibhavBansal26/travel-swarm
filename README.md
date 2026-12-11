@@ -12,19 +12,9 @@ coordinator for a consolidated action plan.
 > [*How I built a Swarm of AI Agents with LangChain*](https://medium.com/@prxshetty/how-i-built-a-swarm-of-ai-agents-with-langchain-2e0916ce0d38),
 > rebuilt on the current LangChain v1 / LangGraph APIs with the improvements listed below.
 
-```
-╭── Traveller ─────────────────────────────────────────────────────────────╮
-│ I'm in Tokyo and my 68-year-old father suddenly has chest pain ...       │
-╰──────────────────────────────────────────────────────────────────────────╯
-  ⚙ EmergencyCoordinator: get_emergency_numbers(country='Japan')
-  ⚙ EmergencyCoordinator: create_incident_case(severity='critical', ...)
-  ↪ EmergencyCoordinator → MedicalEvacuationSpecialist
-  ⚙ MedicalEvacuationSpecialist: assess_medical_urgency(symptoms='...', age=68)
-  ⚙ MedicalEvacuationSpecialist: find_nearest_hospitals(city='Tokyo')
-╭── MedicalEvacuationSpecialist ───────────────────────── 8 steps · 14.2s ─╮
-│ Call 119 now. This is an ambulance emergency ...                         │
-╰──────────────────────────────────────────────────────────────────────────╯
-```
+![Demo: the coordinator hands a stolen-passport case to the Documentation Expert](docs/demo.gif)
+
+<sub>Recorded live with Claude Sonnet 5.5 using <a href="https://github.com/charmbracelet/vhs">vhs</a>. Regenerate with <code>vhs docs/demo.tape</code>.</sub>
 
 ## Architecture
 
